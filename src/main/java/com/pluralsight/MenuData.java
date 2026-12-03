@@ -43,4 +43,22 @@ public class MenuData {
             "Mushrooms"
     };
 
+    // Available sauces.
+    public static final String[] SAUCES = {
+            "Mayo",
+            "Mustard",
+            "Ketchup",
+            "Italian",
+            "Thousand Island",
+            "Vinaigrette"
+    };
+
+    // Available sides.
+    public static final String[] SIDES = {
+            "Au Jus",
+            "Sauce"
+    };
+
+
+
 }
