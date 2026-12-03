@@ -85,3 +85,42 @@ public class Order {
                 getTotal()
         );
     }
+
+    // Builds the text that will be saved in the receipt file.
+    public String createReceipt() {
+
+        StringBuilder receipt = new StringBuilder();
+
+        receipt.append("================================\n");
+        receipt.append("      MARKS-DELI-CENTRAL\n");
+        receipt.append("================================\n\n");
+
+        receipt.append("CUSTOMER RECEIPT\n\n");
+
+        // Add each purchased item to the receipt.
+        for (int i = 0; i < items.size(); i++) {
+
+            receipt.append("Item ").append(i + 1).append("\n");
+
+            receipt.append(items.get(i).getDescription());
+
+            receipt.append("\n\n");
+        }
+
+        receipt.append("--------------------------------\n");
+
+        receipt.append(String.format(
+                java.util.Locale.US,
+                "ORDER TOTAL: $%.2f\n",
+                getTotal()
+        ));
+
+        receipt.append("================================\n");
+        receipt.append("Thank you for visiting!\n");
+
+        return receipt.toString();
+    }
+}
+
+
+
