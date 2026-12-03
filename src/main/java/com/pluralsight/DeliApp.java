@@ -1,5 +1,7 @@
 package com.pluralsight;
 
+import java.io.IOException;
+
 public class DeliApp {
 
     // Controls the different screens of the deli application.
