@@ -1,4 +1,4 @@
 package com.pluralsight;
 
-public class ConsoleInput {
-}
+import java.util.Scanner;
+
