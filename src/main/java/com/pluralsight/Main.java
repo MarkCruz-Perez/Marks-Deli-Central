@@ -35,6 +35,17 @@ public class Main {
             "Guacamole", "Mushrooms"
     );
 
+    private static final List<String> SAUCES = Arrays.asList(
+            "Mayo", "Mustard", "Ketchup",
+            "Italian", "Thousand Island", "Vinaigrette"
+    );
+
+    private static final List<String> SIDES = Arrays.asList(
+            "Au Jus", "Sauce"
+    );
+
+
+
 
 
 
