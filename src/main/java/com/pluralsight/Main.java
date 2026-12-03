@@ -14,4 +14,28 @@ import java.util.Map;
 import java.util.Scanner;
 
 public class Main {
+
+    // Scanner is shared throughout the application for console input.
+    private static final Scanner scanner = new Scanner(System.in);
+
+    // Lists of available sandwich options.
+    private static final List<String> MEATS = Arrays.asList(
+            "Steak", "Ham", "Salami",
+            "Roast Beef", "Chicken", "Bacon"
+    );
+
+
+    private static final List<String> CHEESES = Arrays.asList(
+            "American", "Provolone", "Cheddar", "Swiss"
+    );
+
+    private static final List<String> REGULAR_TOPPINGS = Arrays.asList(
+            "Lettuce", "Peppers", "Onions", "Tomatoes",
+            "Jalapenos", "Cucumbers", "Pickles",
+            "Guacamole", "Mushrooms"
+    );
+
+
+
+
 }
