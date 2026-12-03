@@ -1,0 +1,28 @@
+================================
+      MARKS-DELI-CENTRAL
+================================
+
+CUSTOMER RECEIPT
+
+Item 1
+SANDWICH
+Bread: White
+Size: 8 inch
+Meats: Ham x4, Bacon x5
+Cheeses: American x4
+Regular Toppings: None
+Sauces: Italian, Thousand Island
+Sides: None
+Toasted: Yes
+Price: $21.30
+
+Item 2
+DRINK
+Size: Medium
+Flavor: coke
+Price: $2.50
+
+--------------------------------
+ORDER TOTAL: $23.80
+================================
+Thank you for visiting!
